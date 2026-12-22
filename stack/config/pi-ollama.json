@@ -1,0 +1,13 @@
+{
+  "baseUrl": "http://<server>:9999",
+  "apiKey": "ollama",
+  "api": "openai-completions",
+  "compat": {
+    "supportsDeveloperRole": false,
+    "supportsReasoningEffort": false
+  },
+  "authHeader": false,
+  "prefix": "/v1",
+  "modelOverrides": {},
+  "version": 1
+}

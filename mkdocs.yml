@@ -1,0 +1,37 @@
+site_name: pi-stack
+site_description: >-
+  m0rtadelo's local AI stack: pi.dev + pi-ollama + the llm inference proxy.
+  Docs, downloads and one-command install.
+site_url: https://m0rtadelo.github.io/pi-stack/
+repo_url: https://github.com/m0rtadelo/pi-stack
+repo_name: m0rtadelo/pi-stack
+docs_dir: docs
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:mermaid2.fence_mermaid_custom
+
+plugins:
+  - search
+  - mermaid2:
+      arguments:
+        theme: neutral
+
+nav:
+  - Home: index.md
+  - Install: install.md
+  - LLM service: llm-service.md
+  - Models: models.md
+  - pi extensions: pi-extensions.md

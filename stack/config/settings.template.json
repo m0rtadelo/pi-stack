@@ -1,0 +1,11 @@
+{
+  "defaultProvider": "ollama",
+  "defaultModel": "qwen4-35b-a3b_512k",
+  "defaultThinkingLevel": "high",
+  "packages": [
+    "npm:pi-metrics",
+    "npm:@narumitw/pi-caffeinate",
+    "npm:pi-web-access",
+    "npm:@juicesharp/rpiv-todo"
+  ]
+}
